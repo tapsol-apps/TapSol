@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Us - TapSol</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact TapSol">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: #f4f6f9;
+      color: #2d2d2d;
+      margin: 0;
+    }
+    header {
+      background: #1a1f36;
+      color: #fff;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      font-size: 1.5rem;
+      margin: 0;
+    }
+    nav {
+      display: flex;
+      gap: 1rem;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      padding: 0.3rem 0.9rem;
+      border-radius: 4px;
+    }
+    nav a:hover, nav a.active {
+      background: #2d3657;
+      color: #00bcd4;
+    }
+    main {
+        max-width: 100%; padding: 1rem;
+      margin: 2rem auto;
+      background: #fff;
+      padding: 2rem;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    }
+    main h2 {
+      color: #2c3e50;
+      margin-bottom: 1rem;
+    }
+    main p {
+      margin-bottom: 1rem;
+      line-height: 1.6;
+    }
+    main ul {
+      list-style: none;
+      padding: 0;
+      line-height: 1.8;
+    }
+    main ul li {
+      margin-bottom: 0.8rem;
+    }
+    footer {
+      text-align: center;
+      padding: 1.2rem;
+      background: #1a1f36;
+      color: #ffffff;
+      margin-top: 2rem;
+    }
+    @media (max-width: 768px) {
+      main { padding: 1rem; }
+      header { flex-direction: column; align-items: flex-start; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>TapSol</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms & Uses</a>
+      <a href="contact.html" class="active">Contact Us</a>
+    </nav>
+  </header>
+
+  <main>
+    
+    <!-- Contact Section -->
+  <section id="contact" class="tab-content">
+    <h2>Contact Us</h2>
+    <p>If you have any questions, feel free to reach out at <a href="mailto:sohaibtariq@example.com">gamesblackdoor@gmail.com</a>.</p>
+  </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 TapSol. All rights reserved.</p>
+  </footer>
+</body>
+</html>
